@@ -1,13 +1,13 @@
-//[document-manager](index.md)
+//[transfer-manager](index.md)
 
-# document-manager
+# transfer-manager
 
 ## Packages
 
 | Name |
 |---|
-| [eu.europa.ec.eudi.wallet.document](document-manager/eu.europa.ec.eudi.wallet.document/index.md) |
-| [eu.europa.ec.eudi.wallet.document.credential](document-manager/eu.europa.ec.eudi.wallet.document.credential/index.md) |
-| [eu.europa.ec.eudi.wallet.document.format](document-manager/eu.europa.ec.eudi.wallet.document.format/index.md) |
-| [eu.europa.ec.eudi.wallet.document.metadata](document-manager/eu.europa.ec.eudi.wallet.document.metadata/index.md) |
-| [eu.europa.ec.eudi.wallet.document.sample](document-manager/eu.europa.ec.eudi.wallet.document.sample/index.md) |
+| [eu.europa.ec.eudi.iso18013.transfer](transfer-manager/eu.europa.ec.eudi.iso18013.transfer/index.md) |
+| [eu.europa.ec.eudi.iso18013.transfer.engagement](transfer-manager/eu.europa.ec.eudi.iso18013.transfer.engagement/index.md) |
+| [eu.europa.ec.eudi.iso18013.transfer.readerauth](transfer-manager/eu.europa.ec.eudi.iso18013.transfer.readerauth/index.md) |
+| [eu.europa.ec.eudi.iso18013.transfer.response](transfer-manager/eu.europa.ec.eudi.iso18013.transfer.response/index.md) |
+| [eu.europa.ec.eudi.iso18013.transfer.response.device](transfer-manager/eu.europa.ec.eudi.iso18013.transfer.response.device/index.md) |

@@ -1,0 +1,18 @@
+//[transfer-manager](../../index.md)/[eu.europa.ec.eudi.iso18013.transfer.response](index.md)
+
+# Package-level declarations
+
+## Types
+
+| Name | Summary |
+|---|---|
+| [DisclosedDocument](-disclosed-document/index.md) | [androidJvm]<br>data class [DisclosedDocument](-disclosed-document/index.md)(val documentId: DocumentId, val disclosedItems: List&lt;[DocItem](-doc-item/index.md)&gt;, val keyUnlockData: KeyUnlockData? = null)<br>Represents a response that contains the document data that will be sent to an mdoc verifier |
+| [DisclosedDocuments](-disclosed-documents/index.md) | [androidJvm]<br>class [DisclosedDocuments](-disclosed-documents/index.md)(documents: List&lt;[DisclosedDocument](-disclosed-document/index.md)&gt; = emptyList()) : List&lt;[DisclosedDocument](-disclosed-document/index.md)&gt; <br>The list of disclosed documents, the documents and their elements that the holder has disclosed to the verifier. |
+| [DocItem](-doc-item/index.md) | [androidJvm]<br>interface [DocItem](-doc-item/index.md)<br>Doc item represents a data element |
+| [ReaderAuth](-reader-auth/index.md) | [androidJvm]<br>data class [ReaderAuth](-reader-auth/index.md)(val readerAuth: ByteArray, val readerSignIsValid: Boolean, val readerCertificateChain: List&lt;X509Certificate&gt;, val readerCertificatedIsTrusted: Boolean, val readerCommonName: String)<br>Reader authentication |
+| [Request](-request/index.md) | [androidJvm]<br>interface [Request](-request/index.md)<br>Interface for request |
+| [RequestedDocument](-requested-document/index.md) | [androidJvm]<br>data class [RequestedDocument](-requested-document/index.md)(val documentId: DocumentId, val requestedItems: Map&lt;out [DocItem](-doc-item/index.md), [IntentToRetain](../eu.europa.ec.eudi.iso18013.transfer/-intent-to-retain/index.md)&gt;, val readerAuth: [ReaderAuth](-reader-auth/index.md)?)<br>Represents a request received by a verifier and contains the requested documents and elements |
+| [RequestedDocuments](-requested-documents/index.md) | [androidJvm]<br>class [RequestedDocuments](-requested-documents/index.md)(documents: List&lt;[RequestedDocument](-requested-document/index.md)&gt;) : List&lt;[RequestedDocument](-requested-document/index.md)&gt; <br>Wrapper class that contains the requested documents |
+| [RequestProcessor](-request-processor/index.md) | [androidJvm]<br>fun interface [RequestProcessor](-request-processor/index.md)<br>Interface for request processor. A request processor processes the raw request and returns a processed request. The processed request can be either a success or a failure. If the processed request is a success, the requested documents are returned and the response can be generated. If the processed request is a failure, the error is returned. |
+| [Response](-response/index.md) | [androidJvm]<br>interface [Response](-response/index.md)<br>Interface for response |
+| [ResponseResult](-response-result/index.md) | [androidJvm]<br>sealed interface [ResponseResult](-response-result/index.md)<br>Represents the result of a response |
